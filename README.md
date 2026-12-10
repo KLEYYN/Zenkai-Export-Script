@@ -1,6 +1,6 @@
 # Zenkai — Export en 1 clic
 
-*Auteur : **KLEYYN***, pour Blender 4.2 et plus (testé sur Blender 5.2).
+*Auteur : **KLEYYN***, pour Blender 5.2.
 
 Cet addon prend un vêtement ou une armure (un FBX), le place sur le rig propre **Zenkai_Root** et l'exporte en FBX prêt pour le jeu. **Tout se fait en un seul bouton.**
 
